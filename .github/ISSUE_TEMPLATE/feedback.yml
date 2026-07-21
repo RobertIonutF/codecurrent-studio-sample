@@ -1,0 +1,35 @@
+name: Workflow feedback
+description: Suggest an improvement without sharing private project evidence.
+title: "[Feedback]: "
+labels:
+  - feedback
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste credentials, private logs, personal data, customer data, or paid CodeCurrent source files.
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Scenario
+      description: Describe the type of request and why the current workflow was insufficient.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should the sample ask, distinguish, or produce instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Evidence type
+      options:
+        - Fictional example
+        - Public example
+        - General workflow feedback
+    validations:
+      required: true
+
